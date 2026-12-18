@@ -44,7 +44,7 @@
 
 <img src="./assets/s-projetos.svg" width="100%" alt="03 // Projetos">
 <a href="https://github.com/Nando1N/moukey"><img src="./assets/p-moukey.svg" width="100%" alt="moukey: use o mesmo mouse e teclado em dois computadores"></a>
-<a href="https://pockey.com.br"><img src="./assets/p-pockey.svg" width="100%" alt="Pockey: hub de finanças pessoais pelo WhatsApp"></a>
+<a href="https://pockey.com.br"><img src="./assets/p-pockey.svg" width="100%" alt="Pockey: app de finanças pessoais pelo WhatsApp e pela web, em produção"></a>
 <img src="./assets/p-avenup.svg" width="100%" alt="AvenUP: plataforma de cursos com XP, níveis e certificados">
 <img src="./assets/p-sistemas.svg" width="100%" alt="Sistemas de gestão e automações para empresas">
 
